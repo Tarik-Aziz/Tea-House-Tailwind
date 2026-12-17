@@ -23,19 +23,63 @@
 </head>
 <body>
     <!-- Banner Section -->
-    <section class="grid grid-cols-2 max-w-7xl mx-auto">
+    <section class="grid grid-cols-1 md:grid-cols-2 container mx-auto mb-[70px]">
         <!-- banner-left -->
-        <div class="banner-left space-y-[30px]">
+        <div class="banner-left space-y-[30px] ">
             <h2 class="text-[80px] font-extrabold">It's good <br>
 tea time at The <br> Tea House</h2>
 <p class="text-[18px] text-[#777777] font-medium">Tea and Botanical Solutions Supplier Give Optimum <br> Satisfaction To Your Taste Buds.</p>
 <button class=" py-3 px-5 rounded-e-md bg-amber-600 text-white bg-linear-to-r from-[#FF0000]  to-[#FF8938] to-90% ...">Explore More <span class="-rotate-45 inline-block"><i class="fa-solid fa-arrow-right"></i></span></button>
         </div>
         <!-- banner-right -->
-        <div class="banner-right">
-         <img src="./images/banner.png" alt="">   
+        <div class="banner-right flex justify-end items-end relative">
+         <img src="./images/banner.png" alt=""> 
+           
+         <!-- Rating-div -->
+          <div class="rating bg-white rounded-xl flex justify-center items-center gap-3 w-[255px] h-[100px] absolute left-[230px]">
+            <img src="./images/star.png" alt="" class="w-14 h-14">
+            <div>
+                <h2 class="font-extrabold text-[30px]">5.00</h2>
+                <p class="font-semibold text-[16px] text-[#777777]">Trust Pilot Ratings</p>
+        </div>
+          </div>
 
         </div>
     </section>
+    <!-- Card Section -->
+     <section class="container mx-auto mt-[60px]">
+        <div class="mb-[60px]">
+            <!-- Title -->
+            <h2 class="title font-extrabold text-[45px] w-fit mx-auto mb-[30px]">Our Featured Products</h2>
+            <p class="font-medium text-[16px] text-[#777777] text-center mb-[30px] ">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, <br> by injected humour, or randomised words which don't look even slightly believable. </p>
+        </div>
+        <!-- Card div -->
+         <div class="card-parent grid grid-cols-4 gap-4">
+            <!-- Card-1 -->
+            <div class="card-1 p-5 flex flex-col items-center text-center space-y-[18px] rounded-lg bg-linear-to-r from-[#F4F4F4] to-[#F4F4F4] ">
+                <img src="./images/tea-1.png" alt="">
+                <h2 class="font-extrabold text-[25px]">Milk Tea</h2>
+                <p class="text-[#777777] font-semibold text-[16px]">Creamer could be replaced by fresh milk</p>
+            </div>
+            <!-- Card-2 -->
+         <div class="card-1 p-5 flex flex-col items-center text-center space-y-[18px] rounded-lg bg-linear-to-r from-[#F4F4F4] to-[#F4F4F4] ">
+                <img src="./images/tea-2.png" alt="">
+                <h2 class="font-extrabold text-[25px]">Black Tea</h2>
+                <p class="text-[#777777] font-semibold text-[16px]">Creamer could be replaced by fresh milk</p>
+            </div>
+            <!-- Card-3 -->
+            <div class="card-1  p-5 flex flex-col items-center text-center space-y-[18px] rounded-lg bg-linear-to-r from-[#F4F4F4] to-[#F4F4F4]">
+                <img src="./images/tea-3.png" alt="">
+                <h2 class="font-extrabold text-[25px]">Lemon Tea</h2>
+                <p class="text-[#777777] font-semibold text-[16px]">Creamer could be replaced by fresh milk</p>
+            </div>
+            <!-- Card-4 -->
+          <div class="card-1 p-5 flex flex-col items-center text-center space-y-[18px] rounded-lg bg-linear-to-r from-[#F4F4F4] to-[#F4F4F4]">
+                <img src="./images/tea-4.png" alt="">
+                <h2 class="font-extrabold text-[25px]">Green Tea</h2>
+                <p class="text-[#777777] font-semibold text-[16px]">Creamer could be replaced by fresh milk</p>
+            </div>
+         </div>
+     </section>
 </body> 
 </html>
